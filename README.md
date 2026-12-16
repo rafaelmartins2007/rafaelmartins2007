@@ -64,7 +64,7 @@ If you have an internship in mind, I'd love to chat.
 ## Say hello
 
 <p>
-  <a href="https://www.linkedin.com/in/rafael-martins-14aa01262">
+  <a href="https://www.linkedin.com/in/rafaelmartins96/">
     <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="48" alt="LinkedIn" />
   </a>
   &nbsp;
